@@ -1,6 +1,6 @@
 # dv1612.github.io
 
-Personal portfolio for **Dhruvi Vegda** — Business Analyst & Power BI developer.
+Personal portfolio for **Dhruvi Vegda** — Power BI & Data Analyst.
 
 **Live:** https://dv1612.github.io
 
@@ -20,7 +20,7 @@ index.html      content and structure
 styles.css      design tokens, components, responsive and print rules
 script.js       theme, nav, reveal, counters, lightbox, clipboard
 assets/img/     dashboard previews (WebP), portrait and Open Graph card
-assets/         Dhruvi-Vegda-Resume.pdf (built from the LaTeX source)
+assets/         Dhruvi-Vegda-Resume.pdf
 ```
 
 ### Local preview

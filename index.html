@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dhruvi Vegda — Business Analyst &amp; Power BI Developer</title>
-<meta name="description" content="Business Analyst and Power BI developer in Bengaluru. I turn raw operational data into dashboards and decisions — Python, SQL and Power BI, with three end-to-end analytics case studies.">
+<title>Dhruvi Vegda — Power BI &amp; Data Analyst</title>
+<meta name="description" content="Power BI and Data Analyst in Bengaluru. I turn raw operational data into dashboards and decisions — Python, SQL and Power BI, with three end-to-end analytics case studies.">
 <meta name="author" content="Dhruvi Vegda">
 <meta name="theme-color" content="#0a0e1a">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dhruvi Vegda — Business Analyst &amp; Power BI Developer">
+<meta property="og:title" content="Dhruvi Vegda — Power BI &amp; Data Analyst">
 <meta property="og:description" content="I turn raw operational data into dashboards and decisions. Python · SQL · Power BI.">
 <meta property="og:url" content="https://dv1612.github.io/">
 <meta property="og:image" content="https://dv1612.github.io/assets/img/og-card.jpg">
-<meta property="og:image:alt" content="Dhruvi Vegda — Business Analyst and Power BI developer">
+<meta property="og:image:alt" content="Dhruvi Vegda — Power BI and Data Analyst">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="canonical" href="https://dv1612.github.io/">
@@ -28,7 +28,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dhruvi Vegda",
-  "jobTitle": "Business Analyst",
+  "jobTitle": "Power BI Analyst and Data Analyst",
   "email": "mailto:dhruvivegda2501@gmail.com",
   "telephone": "+91-9429534902",
   "url": "https://dv1612.github.io/",
@@ -88,7 +88,7 @@
   <div class="wrap hero__inner">
     <div class="hero__text">
     <p class="hero__eyebrow reveal">
-      <span class="pulse" aria-hidden="true"></span> Open to Business Analyst &amp; BI roles — Bengaluru / Remote
+      <span class="pulse" aria-hidden="true"></span> Immediate joiner — open to office, hybrid or remote
     </p>
 
     <h1 class="hero__title reveal">
@@ -97,8 +97,8 @@
     </h1>
 
     <p class="hero__lede reveal">
-      Business Analyst at <strong>Adani Enterprises Ltd.</strong>, building automated Power BI reporting with
-      DAX, Power Query and SQL. Below are three end-to-end analytics projects — cleaning pipeline,
+      Data analyst with full-time and internship experience at <strong>Adani</strong>, building automated
+      Power BI dashboards with DAX, Power Query and SQL. Below are three end-to-end analytics projects — cleaning pipeline,
       SQL model and BI layer — each with the code, the dashboard and the decision it supports.
     </p>
 
@@ -121,11 +121,11 @@
     <figure class="hero__portrait reveal">
       <div class="portrait">
         <img src="assets/img/dhruvi.webp" width="460" height="460" fetchpriority="high" decoding="async"
-             alt="Dhruvi Vegda, Business Analyst and Power BI developer">
+             alt="Dhruvi Vegda, Power BI and Data Analyst">
       </div>
       <figcaption class="portrait__badge">
         <span class="portrait__dot" aria-hidden="true"></span>
-        Business Analyst · Adani Enterprises Ltd.
+        Power BI Analyst · Data Analyst
       </figcaption>
     </figure>
 
@@ -158,8 +158,10 @@
       <h2 class="section__title">Three pipelines, end to end</h2>
       <p class="section__sub">
         Each project runs the whole way through: a Python cleaning script with real error handling,
-        a PostgreSQL model built on CTEs and window functions, and a Power BI layer with the DAX
-        written out. Every number below comes from the code — nothing is illustrative.
+        a PostgreSQL model built on CTEs and window functions, and a Power BI project file
+        with DAX measures. Every number below comes from the code. The RFM project
+        uses the public UCI Online Retail dataset; the SaaS and retail projects use simulated data.
+        The dashboard images shown here were made in Python.
       </p>
     </div>
 
@@ -186,7 +188,7 @@
         <h3 class="project__title">E-Commerce Customer Segmentation — RFM</h3>
         <p class="project__headline">
           <strong>20% of customers generate 64% of revenue.</strong>
-          Retention budget moved from blanket discounting to 866 named accounts.
+          Recommended targeted retention over blanket discounts.
         </p>
         <ul class="project__points">
           <li>Cleaned <b>541,909</b> raw transactions down to <b>392,692</b> valid rows in Pandas — duplicates, null customer IDs, cancellations and non-positive lines, each exclusion logged and counted.</li>
@@ -202,6 +204,7 @@
             Code
           </a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/ecommerce-customer-segmentation/blob/main/reports/rfm_case_study.pdf" target="_blank" rel="noopener">Case study (PDF)</a>
+          <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/ecommerce-customer-segmentation/tree/main/power_bi" target="_blank" rel="noopener">Power BI file</a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/ecommerce-customer-segmentation/blob/main/power_bi_dax.txt" target="_blank" rel="noopener">DAX</a>
         </div>
       </div>
@@ -233,12 +236,12 @@
           That makes onboarding the lever, not win-back.
         </p>
         <ul class="project__points">
-          <li>Instrumented a four-stage funnel from <b>66,000 raw event logs</b>, collapsing repeat emits to first touch and voiding out-of-sequence stages that would otherwise inflate every conversion rate.</li>
+          <li>Instrumented a four-stage funnel from <b>66,000 simulated event logs</b>, collapsing repeat emits to first touch and voiding out-of-sequence stages that would otherwise inflate every conversion rate.</li>
           <li>Isolated the single worst leak — <b>57% of users lost</b> between First Use and Paid Upgrade, at a median of 12 days.</li>
           <li>Built cohort retention and MRR movement in PostgreSQL using <code>generate_series</code> to expand each customer into active months; monthly MRR churn of <b>4.2%</b> means ~£196K a year must be replaced before the business grows.</li>
         </ul>
         <ul class="stack" aria-label="Tech stack">
-          <li>Pandas</li><li>Matplotlib</li><li>PostgreSQL</li><li>Cohort analysis</li><li>DAX</li>
+          <li>Pandas</li><li>Matplotlib</li><li>PostgreSQL</li><li>Cohort analysis</li><li>Power BI</li><li>DAX</li>
         </ul>
         <div class="project__links">
           <a class="btn btn--sm btn--primary" href="https://github.com/dv1612/saas-subscription-funnel-churn" target="_blank" rel="noopener">
@@ -246,6 +249,7 @@
             Code
           </a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/saas-subscription-funnel-churn/blob/main/reports/saas_case_study.pdf" target="_blank" rel="noopener">Case study (PDF)</a>
+          <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/saas-subscription-funnel-churn/tree/main/power_bi" target="_blank" rel="noopener">Power BI file</a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/saas-subscription-funnel-churn/blob/main/cohort_retention.sql" target="_blank" rel="noopener">SQL model</a>
         </div>
       </div>
@@ -277,12 +281,12 @@
           174 of those shortages needed a transfer, not a purchase order.
         </p>
         <ul class="project__points">
-          <li>Standardised a <b>6,220-row</b> warehouse extract carrying four SKU spellings, <code>#N/A</code> costs, negative counts and duplicate rows, then merged it with the product master to derive margin per SKU.</li>
+          <li>Standardised a simulated <b>6,220-row</b> warehouse extract carrying four SKU spellings, <code>#N/A</code> costs, negative counts and duplicate rows, then merged it with the product master to derive margin per SKU.</li>
           <li>Joined stock, <b>120 days of sales</b> and the warehouse dimension in PostgreSQL to compute daily sales velocity, days of supply and ABC class across <b>1,200 SKUs</b> in 5 warehouses.</li>
           <li>Ranked the buying list by <b>margin at risk per day</b> rather than by low stock — so a penny line and the best seller are never treated as the same emergency.</li>
         </ul>
         <ul class="stack" aria-label="Tech stack">
-          <li>Pandas</li><li>PostgreSQL</li><li>CTEs</li><li>ABC analysis</li><li>Power BI</li>
+          <li>Pandas</li><li>PostgreSQL</li><li>CTEs</li><li>ABC analysis</li><li>Power BI</li><li>DAX</li>
         </ul>
         <div class="project__links">
           <a class="btn btn--sm btn--primary" href="https://github.com/dv1612/retail-inventory-margin-optimization" target="_blank" rel="noopener">
@@ -290,6 +294,7 @@
             Code
           </a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/retail-inventory-margin-optimization/blob/main/reports/inventory_case_study.pdf" target="_blank" rel="noopener">Case study (PDF)</a>
+          <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/retail-inventory-margin-optimization/tree/main/power_bi" target="_blank" rel="noopener">Power BI file</a>
           <a class="btn btn--sm btn--ghost" href="https://github.com/dv1612/retail-inventory-margin-optimization/blob/main/inventory_analysis.sql" target="_blank" rel="noopener">SQL model</a>
         </div>
       </div>
@@ -326,12 +331,13 @@
         <div class="tl__body">
           <div class="tl__head">
             <h3>Business Analyst</h3>
-            <span class="tl__date">May 2026 — Present</span>
+            <span class="tl__date">May 2026 — Nov 2026</span>
           </div>
           <p class="tl__org">Adani Enterprises Ltd.</p>
           <ul>
-            <li>Engineered <b>5+ automated Power BI dashboards</b> with DAX and Power Query, centralising enterprise data, cutting manual reporting time by <b>15%</b> and giving <b>20+ stakeholders</b> real-time KPIs.</li>
-            <li>Analysed cross-functional project data in SQL and Excel to surface operational bottlenecks, improving project tracking accuracy.</li>
+            <li>Built <b>5+ automated Power BI dashboards</b> with DAX and Power Query, cutting manual reporting time by <b>15%</b>.</li>
+            <li>Centralised enterprise data into one reporting source, giving <b>20+ stakeholders</b> real-time KPIs.</li>
+            <li>Analysed cross-functional project data in SQL and Excel, finding bottlenecks and improving project tracking accuracy.</li>
           </ul>
         </div>
       </li>
@@ -345,8 +351,8 @@
           </div>
           <p class="tl__org">Adani Enterprises Ltd.</p>
           <ul>
-            <li>Led data analysis for the Hunger Box application rollout, extracting usage metrics in SQL to inform cafeteria capacity planning.</li>
-            <li>Coordinated 3 internal teams through implementation issues, holding <b>99% uptime</b> across the pilot.</li>
+            <li>Analysed Hunger Box app usage data in SQL during its rollout, providing insights for cafeteria capacity planning.</li>
+            <li>Coordinated 3 internal teams to resolve implementation issues through the pilot phase.</li>
           </ul>
         </div>
       </li>
@@ -355,27 +361,13 @@
         <div class="tl__dot" aria-hidden="true"></div>
         <div class="tl__body">
           <div class="tl__head">
-            <h3>Power Platform Developer</h3>
+            <h3>Power Platform Developer Intern</h3>
             <span class="tl__date">Jan 2025 — Apr 2025</span>
           </div>
           <p class="tl__org">Adani Power Ltd.</p>
           <ul>
             <li>Built and deployed <b>PRAVIX</b> in Power Apps to automate APM access requests, cutting turnaround time by <b>30%</b>.</li>
             <li>Configured multi-level approval workflows and automated notifications, with SOPs for operational compliance.</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="tl reveal">
-        <div class="tl__dot" aria-hidden="true"></div>
-        <div class="tl__body">
-          <div class="tl__head">
-            <h3>Sales Executive</h3>
-            <span class="tl__date">Jan 2023 — Feb 2023</span>
-          </div>
-          <p class="tl__org">Dabur Ltd.</p>
-          <ul>
-            <li>Used historical sales and customer analytics to sharpen retail supermarket interactions and lift consumer engagement.</li>
           </ul>
         </div>
       </li>
@@ -427,7 +419,7 @@
       <p class="eyebrow">About</p>
       <h2 class="section__title">Analyst first, dashboard second</h2>
       <p>
-        I'm a Business Analyst and Power BI developer based in Bengaluru. Most of my work starts the
+        I'm a Power BI and Data Analyst based in Bengaluru. Most of my work starts the
         same way: someone has a report that takes hours to produce and still doesn't answer the
         question. I rebuild the path from raw data to the decision — cleaning and validating the
         inputs, modelling them in SQL, then publishing something stakeholders can actually use.
@@ -479,7 +471,7 @@
         <p class="eyebrow">Contact</p>
         <h2 class="section__title">Let's talk about your reporting</h2>
         <p>
-          I'm open to Business Analyst, Data Analyst and Power BI roles in Bengaluru or remote.
+          I can join immediately and I'm open to Power BI, Data Analyst and Business Analyst roles in Bengaluru or remote.
           The fastest way to reach me is email — I reply the same day.
         </p>
       </div>
